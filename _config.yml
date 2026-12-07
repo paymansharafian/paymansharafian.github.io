@@ -9,7 +9,7 @@ last_name: Sharafian
 contact_note: >
   Robotics research engineer focused on pHRI, sensor fusion, and adaptive control.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Robotics research engineer and Ph.D. candidate working on human-robot interaction, sensor fusion, and full-stack robotic systems.
+  Robotics research engineer with a Ph.D., working on human-robot interaction, sensor fusion, and full-stack robotic systems.
 footer_text:
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
