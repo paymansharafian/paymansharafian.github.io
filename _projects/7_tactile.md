@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "Tactile Handlebar and Deep Learning for Safe Interaction with a Robot Nursing Assistant"
-description: "A sensorized handlebar that reads grip finger by finger, paired with deep sequence models that flag adverse events such as panic grips and one-hand releases while a patient is walking with ARNA. Under review at IEEE Transactions on Medical Robotics and Bionics."
+description: "A sensorized handlebar that reads grip finger by finger, paired with deep sequence models that flag adverse events such as panic grips and one-hand releases while a patient is walking with ARNA. Accepted at IEEE Transactions on Medical Robotics and Bionics."
 img: assets/img/tactile/tactile_handlebar_thumb.jpg
 importance: 7
 category: work
-paper_status: "Under Review: IEEE Transactions on Medical Robotics and Bionics"
+paper_status: "Accepted: IEEE Transactions on Medical Robotics and Bionics"
 tech: [ROS, Python, PyTorch, TCN, Kalman Filter, FSR Array, ATI F/T, Arduino, SLA 3D Printing]
 ---
 
@@ -77,4 +77,4 @@ The false-alarm figure needs reading carefully. Of the 1.45 alarms per minute ov
 
 Three things bound the claims. The participants were healthy adults performing scripted events, and the cohort skewed male and White with a mean age of 33.6, so patients with tremor, spasticity, fatigue or grip deficits may produce far weaker signals. The residual false alarms still matter over a long shift and argue for a threshold that adapts to context rather than a fixed one. The system also reads tactile data alone, and pairing it with lower-limb kinematics is the obvious way to corroborate an ambiguous grip. This is a proof of concept, not a claim of clinical readiness.
 
-This manuscript is **under review at _IEEE Transactions on Medical Robotics and Bionics_**. Detailed results will be provided after publication.
+This paper has been **accepted for publication in _IEEE Transactions on Medical Robotics and Bionics_**. Detailed results will be provided after publication.
