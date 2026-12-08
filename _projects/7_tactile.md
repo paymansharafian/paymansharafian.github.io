@@ -6,7 +6,7 @@ img: assets/img/tactile/tactile_handlebar_thumb.jpg
 importance: 7
 category: work
 paper_status: "Under Review: IEEE Transactions on Medical Robotics and Bionics"
-tech: [ROS, Python, PyTorch, TCN, Kalman Filter, FSR Array, ATI F/T, Arduino, SLA 3D Printing, PCB Design]
+tech: [ROS, Python, PyTorch, TCN, Kalman Filter, FSR Array, ATI F/T, Arduino, SLA 3D Printing]
 ---
 
 A robotic walker that reads its user through a single six-axis force/torque sensor knows the _net_ push on the handlebar and nothing else. That is enough to move the robot compliantly, but far too coarse for safety. A patient tightening into a panic grip, letting go with one hand, or losing balance produces a distributed change in how their fingers press, and a single-point sensor averages exactly that signal away. This project asks whether measuring grip at finger resolution lets the robot see a fall coming before it becomes one. As first author I led it end to end, covering the handlebar design and sensor placement, the signal-conditioning hardware, the filtering and deep-learning pipeline, and the deployment and human-subject trials on the robot.
