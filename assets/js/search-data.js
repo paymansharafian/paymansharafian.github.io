@@ -112,7 +112,7 @@ ninja.data = [{
               window.location.href = "/projects/6_intent/";
             },},{id: "projects-tactile-handlebar-and-deep-learning-for-safe-interaction-with-a-robot-nursing-assistant",
           title: 'Tactile Handlebar and Deep Learning for Safe Interaction with a Robot Nursing Assistant...',
-          description: "A sensorized handlebar that reads grip finger by finger, paired with deep sequence models that flag adverse events such as panic grips and one-hand releases while a patient is walking with ARNA. Under review at IEEE Transactions on Medical Robotics and Bionics.",
+          description: "A sensorized handlebar that reads grip finger by finger, paired with deep sequence models that flag adverse events such as panic grips and one-hand releases while a patient is walking with ARNA. Accepted at IEEE Transactions on Medical Robotics and Bionics.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/7_tactile/";
             },},{id: "projects-parallel-neural-networks-adaptive-user-interface-for-robot-teleoperation",
